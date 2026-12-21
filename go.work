@@ -1,0 +1,13 @@
+go 1.26.0
+
+use (
+	.
+	./dropboxfs
+	./ftpfs
+	./s3fs
+	./sftpfs
+	./tools
+	./webdavfs
+	./smbfs
+	./azureblobfs
+)
